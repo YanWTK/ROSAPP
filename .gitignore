@@ -1,0 +1,12 @@
+node_modules/
+.expo/
+.expo-home/
+.eas-home/
+backups/
+web-build/
+android/
+ios/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

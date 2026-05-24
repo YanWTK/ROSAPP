@@ -1,0 +1,21 @@
+export const colors = {
+  background: '#F6F4EF',
+  background2: '#FFFFFF',
+  panel: '#FFFFFF',
+  panelSoft: 'rgba(15,23,42,0.04)',
+  glass: 'rgba(255,255,255,0.86)',
+  glassStrong: 'rgba(255,255,255,0.96)',
+  border: 'rgba(15,23,42,0.08)',
+  cyan: '#3B82F6',
+  blue: '#2F6BFF',
+  violet: '#6D5EF6',
+  green: '#12B76A',
+  yellow: '#C58A1A',
+  orange: '#D97706',
+  red: '#D92D20',
+  text: '#111827',
+  muted: '#667085',
+  subtle: '#98A2B3',
+  black: '#111827',
+  white: '#FFFFFF'
+};
